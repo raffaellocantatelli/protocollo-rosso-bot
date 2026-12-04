@@ -11,7 +11,8 @@ RIGHE = [
     ["/azione", "/veli", "/etichetta"],
     ["/testimone", "/fuori", "/libro"],
     ["/palestra", "/corpo", "/metodo"],
-    ["/registro", "/ping", CHIUDI],
+    ["/misura", "/misure", "/registro"],
+    ["/ping", CHIUDI],
 ]
 
 TASTIERA = ReplyKeyboardMarkup(RIGHE, resize_keyboard=True, is_persistent=False)

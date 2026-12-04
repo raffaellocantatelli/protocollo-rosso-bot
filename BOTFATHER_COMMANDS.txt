@@ -13,6 +13,8 @@ rrr - Tastiera con tutti i comandi
 libro - Il Protocollo a pagine
 registro - Registro epistemico
 stato - Conteggi tecnici
+misura - Registra una misura (peso, vita, passi…)
+misure - Trend, bilancio e verdetto verso la meta
 testimone - Un atto che un terzo può vedere
 fuori - Una cosa fatta oggi, fuori da qui
 ping - Verifica se il processo è vivo

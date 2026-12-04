@@ -250,6 +250,8 @@ HELP = """\\
 /azione — un atto che un altro possa vedere
 /veli — i tre veli
 /etichetta — dove sta una frase
+/registro — il tuo registro epistemico
+/stato — quante possibilità hai aperto
 /rrr — tastiera (include extra)
 /ping — se tace, sveglialo
 
